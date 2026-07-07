@@ -1,0 +1,187 @@
+#lien {
+    border-bottom: 1px solid var(--colorWhite);
+}
+.aproposSection {
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.aproposSection div {
+    width: 40%;
+
+}
+.aproposSection div p, .cuisinier div p {
+    text-align: justify;
+    text-align-last: center;
+}
+.aproposSection div img {
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid var(--colorWhite);
+    color: var(--colorWhite);
+}
+.cuisinier {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px 0;
+}
+.cuisinier div {
+    width: 40%;
+}
+.personnel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    gap: 5px;
+    padding: 10px;
+    box-shadow: 0 5px 5px var(--colorShadow);
+}
+.personnel img {
+    position: relative;
+    top: 80px;
+    width: 40%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 40%;
+    border: 5px solid var(--colorWhite);
+}
+#cuisinier {
+    transform: rotate(-15deg);
+    transition: .3s;
+}
+#serveur {
+    transform: rotate(15deg);
+    transition: .3s;
+}
+#chefImg {
+    position: relative;
+    top: -80px;
+    transition: .3s;
+}
+#cuisinier:hover, #serveur:hover, #chefImg:hover {
+    transform: scale(1.25);
+    z-index: 1;
+    border-radius: 10%;
+    cursor: pointer;
+}
+.cuisinier div li {
+    margin: 10px 0;
+    text-align: justify;
+}
+.temoignage {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px 0;
+}
+#temoinTitle {
+    text-align: center;
+    margin-top: 50px;
+}
+#temoinPara {
+    margin: auto;
+    width: 75%;
+    text-align: justify;
+    text-align-last: center;
+}
+.temoignage div {
+    width: 250px;
+}
+.temoignage p {
+    border-left: 5px solid var(--colorBlack);
+    padding: 0 30px;
+    text-align: justify;
+    color: var(--colorBlack);
+    transition: .3s;
+}
+.temoignage p:hover {
+    opacity: 0.5;
+}
+.formulaire {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+.formAvis {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 3px 6px var(--colorShadow);
+    padding: 25px;
+    border-radius: 15px;
+}
+.formAvis h3 {
+    text-transform: uppercase;
+    text-align: center;
+}
+.formAvis div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+}
+.formAvis input, .formAvis textarea, .formAvis select {
+    border: none;
+    box-shadow: 0 3px 6px var(--colorShadow);
+    border-radius: 6px;
+    outline: none;
+    padding: 15px;
+    background: transparent;
+}
+.formAvis input {
+    width: 50%;
+}
+.formAvis textarea {
+    width: 100%;
+    height: 150px;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
+#btnEnvoyer {
+    width: 100%;
+    background: var(--colorBlack);
+    color: var(--colorWhite);
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+}
+#btnEnvoyer:hover {
+    background-color: transparent;
+    color: var(--colorBlack);
+}
+
+
+@media (max-width: 768px) {
+    .aproposSection {
+        padding-top: 200px;
+    }
+    .aproposSection div, .cuisinier div {
+        width: 80%;
+    }
+    .personnel img {
+        width: 40%;
+        height: 180px;
+    }
+    .formAvis {
+        width: 75%;
+    }
+    .formAvis div {
+        flex-wrap: wrap;
+    }
+    .formAvis input {
+        width: 100%;
+    }
+}

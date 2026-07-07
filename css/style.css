@@ -1,0 +1,208 @@
+/* Universel */
+@font-face {
+    font-family: Libertinus;
+    src: url(fonts/LibertinusSerif-SemiBoldItalic.woff2);
+}
+@font-face {
+    font-family: Decorate;
+    src: url(fonts/Decorate-Regular.woff2);
+}
+* {
+    font-family: Libertinus, Verdana, Geneva, Tahoma, sans-serif;
+}
+* a {
+    text-decoration: none;
+    color: #000;
+}
+:root {
+    --colorYellow: #f5c542;
+    --colorHover: rgba(255, 255, 255, 0.2);
+    --colorWhite: #feffee;
+    --colorBlack: #1a1a1a;
+    --colorShadow: #cccccc;
+    --backAccueil: rgba(0, 0, 0, 0.7);
+    --fontFamily: Decorate;
+}
+.accueil {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    color: var(--colorWhite);
+}
+.accueil h2 {
+    font-size: clamp(1rem, 100px, 3rem);
+    color: var(--colorYellow);
+    margin: 0;
+    text-transform: uppercase;
+    text-align: center;
+}
+.accueil p {
+    width: 75%;
+    text-align: justify;
+    text-align-last: center;
+    font-weight: 600;
+    font-family: var(--fontFamily);
+}
+body {
+    margin: 0;
+    background: var(--colorWhite);
+}
+header {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    color: var(--colorWhite);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+.logo {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo h2 {
+    margin: 0;
+    font-family: var(--fontFamily);
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+nav a {
+    color: var(--colorWhite);
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 5px 15px;
+    transition: .3s;
+    font-size: 10px;
+}
+#accueil {
+    border-radius: 15px 0 0 15px;
+    border: 1px solid var(--colorWhite);
+    color: var(--colorWhite);
+}
+nav a:hover {
+    transform: translateY(-5px);
+    border-bottom: 1px solid var(--colorWhite);
+}
+.miniNav {
+    position: absolute;
+    right: 0;
+    top: 0;
+    min-height: 100vh;
+    width: 0;
+    padding: 15px 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: .3s;
+    overflow: hidden;
+}
+.menuBurger svg {
+    width: 30px;
+    fill: var(--colorWhite);
+    height: 30px;
+    cursor: pointer;
+    transform: rotateY(180deg);
+    display: block;
+    padding: 10px;
+}
+.menuBurger svg:hover {
+    background-color: var(--colorHover);
+    border-radius: 3px;
+}
+.miniNav a {
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+    margin: 0 5px;
+    transition: .3s;
+}
+.miniNav a:hover {
+    background: var(--colorHover);
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #000;
+    color: var(--colorWhite);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 20px;
+}
+.footerContent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footerContent a {
+    display: block;
+    color: var(--colorWhite);
+    margin: 10px 0;
+    transition: .2s;
+}
+.footerContent a:hover {
+    text-decoration: underline;
+    padding-left: 5px;
+}
+
+/* Animation */
+.viens * {
+    animation: .5s viens forwards;
+}
+@keyframes viens {
+    from {
+        scale: 0.0;
+        opacity: 0.5;
+    }
+    to {
+        scale: 1.0;
+        opacity: 1.0;
+    }
+}
+
+.milieu, .personnel {
+    animation: milieu;
+    animation-timeline: view();
+}
+@keyframes milieu {
+    from {
+        opacity: 0;
+        transform: translateY(100%) scale(0.75);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(0) scale(1.0);
+    }
+}
+.voirImg {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80vw;
+    height: 80vh;
+    z-index: 10000;
+    backdrop-filter: blur(5px);
+}
+img {
+    background-color: #000;
+    border-radius: 3px;
+    color: var(--colorWhite);
+}

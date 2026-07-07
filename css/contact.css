@@ -1,0 +1,214 @@
+#lien {
+    border-bottom: 1px solid var(--colorWhite);
+}
+.accueil {
+    background: linear-gradient(var(--backAccueil), var(--backAccueil)), url(../images/contact.jpg) no-repeat center center/cover;
+}
+.accueil div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.accueil div a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: var(--colorWhite);
+}
+.accueil div a svg {
+    width: 30px;
+    height: 30px;
+    border-radius: 10%;
+    background-color: var(--colorWhite);
+}
+#fb {
+    fill: rgb(18, 81, 255);
+}
+#in {
+    fill: rgb(214, 8, 149);
+}
+#wa {
+    fill: rgb(4, 141, 66);
+}
+#tik {
+    fill: #002d3a;
+}
+.contactHome {
+    width: 60%;
+    margin: auto;
+}
+.contactHome h3 {
+    text-align: center;
+    font-size: 26px;
+}
+.contactHome p {
+    text-align: justify;
+    text-align-last: center;
+}
+.contact {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    padding: 50px 0;
+    box-sizing: border-box;
+}
+.contact aside, .contact article {
+    width: 40%;
+    box-sizing: border-box;
+}
+.carte {
+    box-shadow: 0 0 10px var(--colorShadow);
+    border-radius: 15px;
+    overflow: hidden;
+}
+.contactH3 {
+    background-color: var(--colorBlack);
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+}
+.contactH3 h3 {
+    margin: 0;
+    padding: 0;
+    color: var(--colorWhite);
+}
+.carte iframe {
+    width: 100%;
+    height: 120%;
+    min-height: 400px;
+}
+.adresse {
+    padding: 10px 20px;
+}
+.adresse div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.adresse svg {
+    width: 40px;
+    height: 40px;
+    fill: var(--colorYellow);
+}
+.adresse h4 {
+    margin: 0;
+}
+.adresse p {
+    text-align: justify;
+}
+.contact article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.contact article a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contact article a, .horaire {
+    box-shadow: 0 0 10px var(--colorShadow);
+    width: 250px;
+    height: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: .2s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+}
+.horaire h3 {
+    text-align: center;
+}
+.contact article a, .horaire p {
+    text-align: justify;
+    font-size: 12px;
+}
+.contact article a:hover, .horaire:hover {
+    scale: 1.1;
+    text-decoration: 1px solid underline;
+}
+.contact article a *, .horaire * {
+    margin: 0;
+    padding: 0;
+    padding: 5px 0;
+}
+.contact .img {
+    margin: 0 auto;
+}
+.contact .img svg {
+    width: 80px;
+    height: 80px;
+    fill: var(--colorYellow);
+}
+.message {
+    color: var(--colorBlack);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 900;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+.message p {
+    text-transform: uppercase;
+    font-size: 25px;
+    color: var(--colorBlack);
+    margin: 0;
+}
+.message h1 {
+    font-size: 40px;
+}
+.formulaire {
+    display: grid;
+    justify-content: center;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(2, 300px);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.formulaire input {
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    box-shadow: 0 0 5px var(--colorShadow);
+}
+.formulaire input[type="submit"] {
+    width: 100%;
+    font-weight: 600;
+    color: var(--colorWhite);
+    background-color: var(--colorYellow);
+    cursor: pointer;
+    transition: .1s;
+}
+.formulaire input[type="submit"]:hover {
+    background-color: var(--colorWhite);
+    color: var(--colorBlack);
+}
+.formulaire textarea {
+    grid-column: span 2;
+    height: 100px;
+    overflow: auto;
+    border-radius: 3px;
+    padding: 10px;
+    border: none;
+    box-shadow: 0 0 5px var(--colorShadow);
+}
+
+@media (max-width: 768px) {
+    .contact aside, .contact article {
+        width: 90%;
+    }
+    .formulaire {
+        grid-template-columns: repeat(2, 45%);
+    }
+}

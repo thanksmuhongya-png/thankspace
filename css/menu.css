@@ -1,0 +1,132 @@
+#lien {
+    border-bottom: 1px solid var(--colorWhite);
+}
+.accueil {
+    animation: nosMenus 60s ease-in-out infinite alternate;
+}
+@keyframes nosMenus {
+    from {
+        background: linear-gradient(var(--backAccueil), var(--backAccueil)), url(../images/plat1.jpg) no-repeat center center/cover;
+    }
+    50% {
+        background: linear-gradient(var(--backAccueil), var(--backAccueil)), url(../images/plat2.jpg) no-repeat center center/cover;
+    }
+    to {
+        background: linear-gradient(var(--backAccueil), var(--backAccueil)), url(../images/plat3.jpg) no-repeat center center/cover;
+    }
+}
+.menus {
+    width: 100%;
+    padding-bottom: 50px;
+}
+.menus h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+.menus div {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+}
+.menus div aside {
+    width: 60%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.menus div h3 {
+    margin: 0;
+}
+.menus div p {
+    text-align: justify;
+    padding: 0 10px;
+    padding-bottom: 15px;
+}
+.menus div a {
+    padding: 10px;
+    border: 2px solid var(--colorYellow);
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: .2s ease-in-out;
+}
+.menus div a:hover {
+    background-color: var(--colorYellow);
+}
+.articleLeft {
+    display: flex;
+    justify-content: end;
+    border-radius: 0 50px 50px 0;
+}
+.articleRight {
+    border-radius: 50px 0 0 50px;
+}
+.menus div article {
+    box-shadow: 0 3px 6px var(--colorShadow);
+    width: 40%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.menus div img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.articleLeft img {
+    border-radius: 0 50px 50px 0;
+}
+.articleRight img {
+    border-radius: 50px 0 0 50px;
+}
+.reservation {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.reservation h2 {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 50px;
+}
+.reservation p {
+    text-align: justify;
+    text-align-last: center;
+}
+.reservation a {
+    margin: 30px 0;
+    padding: 10px;
+    border: 2px solid var(--colorYellow);
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: .2s ease-in-out;
+}
+.reservation a:hover {
+    background-color: var(--colorYellow);
+}
+@media (max-width: 768px) {
+    .menus {
+        width: 90%;
+        margin: auto;
+    }
+    .menus div {
+        justify-content: center;
+        margin-bottom: 15px;
+        padding: 15px 0;
+        box-sizing: border-box;
+        box-shadow: 0 0 10px var(--colorShadow);
+        border-radius: 15px;
+    }
+    .menus div article {
+        width: 90%;
+        margin: 10px 0;
+        border-radius: 15px;
+    }
+    .menus div aside {
+        width: 100%;
+    }
+    .menus article img {
+        width: 100%;
+        border-radius: 15px;
+    }
+}

@@ -1,0 +1,29 @@
+main {
+    padding-top: 150px;
+    padding-bottom: 50px;
+}
+.formulaire {
+    width: 50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+input, textarea {
+    padding: 10px;
+    border: 1px solid var(--colorBlack);
+    border-radius: 4px;
+}
+textarea {
+    min-height: 150px;
+}
+input[type="submit"] {
+    background-color: var(--colorBlack);
+    color: var(--colorWhite);
+    cursor: pointer;
+    transition: .2s;
+}
+input[type="submit"]:hover {
+    background-color: var(--colorWhite);
+    color: var(--colorBlack);
+}

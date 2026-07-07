@@ -1,0 +1,97 @@
+/* Index / Accueil */
+.home {
+    background: linear-gradient(var(--backAccueil), var(--backAccueil)) ,url(../images/restau.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--colorWhite);
+}
+.home * {
+    z-index: 1;
+}
+.accueilContent {
+    width: 75%;
+}
+.home h1 {
+    font-size: clamp(1rem, 100px, 3rem);
+    color: var(--colorYellow);
+}
+.home p {
+    font-weight: 600;
+    text-align: justify;
+    text-align-last: center;
+    margin-bottom: 80px;
+}
+.home a {
+    color: var(--colorWhite);
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 15px;
+    border: 1px solid var(--colorYellow);
+    transition: .3s;
+}
+.home a:hover {
+    background: var(--colorYellow);
+    color: var(--colorBlack);
+    border: 1px solid transparent;
+}
+.nosMenus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+}
+.menu div {
+    width: 160px;
+    height: 350px;
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 3px 6px var(--colorShadow);
+    text-align: center;
+    transition: .2s;
+    color: var(--colorBlack);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.menu div:hover {
+    box-shadow: 0 3px 6px var(--colorBlack);
+}
+.menu div img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+.menu div p {
+    color: var(--colorShadow);
+    font-size: 12px;
+    text-align: justify;
+    text-align-last: center;
+}
+.menu div span {
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 4px;
+    transition: .3s;
+}
+@media (max-width: 768px) {
+    .menu {
+        gap: 10px;
+    }
+}
